@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="text-center">
+    <h2>Nostalgy</h2>
+    <h3>{{ user.name }} {{ user.surname }}</h3>
+    <p>Hometown {{ city }}</p>
+    <img src="{{ map_url }}" alt="Карта города" class="img-fluid">
+</div>
+{% endblock %}
